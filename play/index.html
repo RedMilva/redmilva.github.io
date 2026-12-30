@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Mournwright</title>
+<meta name="description" content="Play Mournwright, a free dark pixel art RPG, right in your browser. Nothing to install.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://redmilva.com/play/">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="app/192.png"><link rel="apple-touch-icon" href="app/touch.png">
+<meta name="theme-color" content="#0a0710"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mournwright"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta property="og:title" content="Play Mournwright"><meta property="og:description" content="Play Mournwright, a free dark pixel art RPG, right in your browser. Nothing to install."><meta property="og:type" content="website"><meta property="og:url" content="https://redmilva.com/play/"><meta property="og:image" content="https://redmilva.com/img/share-game.jpg"><meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div id="load">Loading Mournwright</div>
+<main id="stage">
+  <canvas id="cv"></canvas>
+  <div id="mhud"><button class="face" data-a="win:char" aria-label="Character"><canvas width="18" height="18"></canvas><b></b></button><div class="bars"><div class="bar hp"><i></i><span></span></div><div class="bar mp"><i></i><span></span></div><div class="bar xp"><i></i><span></span></div></div><canvas class="mini" data-a="win:map" role="button" aria-label="Open map" width="220" height="220"></canvas></div>
+  <div id="quest" data-a="goq" role="button" aria-label="Walk to your quest"></div><div id="rate" hidden></div><div id="tst" hidden></div>
+  <button id="offer" data-a="offer" hidden></button>
+  <button id="wb" data-a="win:map" hidden></button>
+  <div id="coach" role="status" hidden></div>
+  <div id="boss" hidden></div>
+  <div id="zone"></div>
+  <div id="sys" role="status"></div>
+  <div id="log" aria-live="polite"></div>
+  <div id="lbook" hidden></div>
+  <div id="hot"></div>
+  <div id="mbtn"><button class="b" data-a="next">Next target</button><button class="b" data-a="bag">Bag</button><button class="b" data-a="win:char">Character<i class="lvlup" hidden></i></button><button class="b" data-a="win:tree">Talents<i class="tpt" hidden></i></button><button class="b" data-a="win:pet">Companion<i class="ppt" hidden></i></button><button class="b" data-a="win:menu">Menu<i class="bpt" hidden></i></button></div>
+  <div id="joy"><i id="nub"></i></div>
+</main>
+<aside id="side">
+  <div class="whor"><button class="face" data-a="win:char" aria-label="Character"><canvas width="18" height="18"></canvas><b></b></button><div id="who"></div></div>
+  <div class="bars"><div class="bar hp"><i></i><span></span></div><div class="bar mp"><i></i><span></span></div><div class="bar xp"><i></i><span></span></div></div>
+  <div id="st" class="seg"></div>
+  <div class="two"><canvas class="mini" data-a="win:map" role="button" aria-label="Open map" width="280" height="280"></canvas><div id="eq"></div></div>
+  <div id="bagh"><b>Bag</b><span></span><button class="b" data-a="win:chest" hidden>Chest<i class="cpt" hidden></i></button><button class="b" data-a="win:gems" hidden>Gems</button><button class="b" data-a="sort">Sort</button></div>
+  <div id="bagq"></div>
+  <div id="bagf"></div>
+  <div id="inv"></div>
+  <div id="tgt" hidden></div>
+  <nav><button class="b" data-a="win:char">Character<i class="lvlup" hidden></i></button><button class="b" data-a="win:tree">Talents<i class="tpt" hidden></i></button><button class="b" data-a="win:map">Map</button><button class="b" data-a="win:cards">Collection</button><button class="b" data-a="win:town">Emberhold</button><button class="b" data-a="win:pet">Companion<i class="ppt" hidden></i></button><button class="b" data-a="win:jobs">Professions</button><button class="b" data-a="win:quests">Quests</button><button class="b" data-a="win:menu">Menu<i class="bpt" hidden></i></button><button class="b shut" data-a="bag">Close</button></nav>
+</aside>
+<div id="win" hidden></div>
+<div id="tip" hidden></div>
+<script>/* felen samlas till report.js, samma fel räknas bara upp */ const ERRS = []; { const add = e => { const t = String(e && e.stack || e && e.message || e).replace(/(file|https?):\/\/\S*\//g, '').slice(0, 500), o = ERRS.find(x => x.t === t); if (o) o.n++; else { ERRS.push({t, n:1}); if (ERRS.length > 6) ERRS.splice(3, 1); } }; addEventListener('error', e => add(e.error || e.message)); addEventListener('unhandledrejection', e => add(e.reason)); }</script>
+<script src="forst.js"></script><script src="data.js"></script><script src="atlas.js"></script><script src="map.js"></script><script src="sfx.js"></script><script src="music.js"></script><script src="game.js"></script><script src="town.js"></script><script src="ruins.js"></script><script src="coast.js"></script><script src="evo.js"></script><script src="camp.js"></script><script src="worldboss.js"></script><script src="craft.js"></script><script src="night.js"></script><script src="pet.js"></script><script src="rebirth.js"></script><script src="trials.js"></script><script src="legend.js"></script><script src="jobs.js"></script><script src="side.js"></script><script src="nemesis.js"></script><script src="bounties.js"></script><script src="necro.js"></script><script src="ship.js"></script><script src="worlds.js"></script>
+<script src="worlds2.js"></script><script src="legend2.js"></script><script src="base.js"></script><script src="setbook.js"></script><script src="loadout.js"></script><script src="ascend.js"></script>
+<script src="paladin.js"></script><script src="view.js"></script><script src="looks.js"></script><script src="ascview.js"></script><script src="style.js"></script><script src="ui.js"></script><script src="tips.js"></script><script src="worldmap.js"></script><script src="cloud.js"></script><script src="comfort.js"></script><script src="gems.js"></script><script src="blood.js"></script><script src="baseui.js"></script><script src="reroll.js"></script><script src="travel.js"></script>
+<script src="bag.js"></script>
+<script src="house.js"></script>
+<script src="market.js"></script><script src="dungeons.js"></script><script src="dungui.js"></script><script src="ease.js"></script><script src="autospell.js"></script><script src="beasts.js"></script><script src="gear.js"></script><script src="today.js"></script><script src="qol.js"></script><script src="askby.js"></script><script src="frame.js"></script><script src="lefty.js"></script><script src="ways.js"></script><script src="recap.js"></script><script src="train.js"></script><script src="trip.js"></script><script src="past.js"></script><script src="lives.js"></script><script src="siege.js"></script><script src="siegeui.js"></script><script src="book.js"></script><script src="events.js"></script><script src="eventsui.js"></script><script src="reborn.js"></script><script src="wardrobe.js"></script><script src="handy.js"></script><script src="account.js"></script><script src="flow.js"></script><script src="journal.js"></script><script src="matinfo.js"></script><script src="logbook.js"></script><script src="quicksell.js"></script><script src="orchard.js"></script><script src="orchui.js"></script><script src="newmap.js"></script><script src="quests.js"></script><script src="questsui.js"></script><script src="keys.js"></script><script src="buffs.js"></script><script src="find.js"></script><script src="pclayout.js"></script><script src="walk.js"></script><script src="gait.js"></script><script src="rivals.js"></script><script src="rivalsui.js"></script><script src="brands.js"></script><script src="guide.js"></script><script src="dif.js"></script><script src="cap.js"></script><script src="news.js"></script><script src="calm.js"></script><script src="report.js"></script><script src="web.js"></script><script src="hem.js"></script><script src="scene.js"></script><script src="main.js"></script>
+</body>
+</html>

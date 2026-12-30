@@ -1,0 +1,3 @@
+Graphics: Dungeon Crawl Stone Soup tiles (rltiles), CC0. https://github.com/crawl/tiles
+Some of the tiles are recolored for this game.
+Fonts: Fira Sans and Grenze Gotisch, SIL Open Font License 1.1. See OFL-FiraSans.txt and OFL-GrenzeGotisch.txt.
