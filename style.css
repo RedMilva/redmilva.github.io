@@ -197,3 +197,4 @@ footer{background:var(--red);padding:clamp(56px,8vw,100px) var(--side) 28px}
 }
 @media(max-width:480px){.brand span{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.steps+h3{margin-top:44px}
